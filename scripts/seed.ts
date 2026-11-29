@@ -1,5 +1,4 @@
 import mongoose from 'mongoose';
-import bcrypt from 'bcryptjs';
 import connectDB from '@/lib/mongodb';
 import User from '@/models/User';
 import Product from '@/models/Product';
@@ -427,11 +426,10 @@ async function seed() {
     await Coupon.insertMany(coupons);
     console.log('Created coupons');
 
-    const adminPassword = await bcrypt.hash('TinyTalesAdmin2024!', 12);
     await User.create({
       name: 'Admin',
       email: 'admin@tinytales.in',
-      password: adminPassword,
+      password: 'TinyTalesAdmin2024!',
       role: 'admin',
       isVerified: true,
       isActive: true,

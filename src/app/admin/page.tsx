@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { useSession } from "next-auth/react";
 import Link from "next/link";
 import { signOut } from "next-auth/react";
-import { LayoutDashboard, Package, Users, DollarSign, TrendingUp, AlertTriangle, ShoppingBag, Plus, Search, MoreVertical, ChevronRight, Download, Edit, Trash2, Eye } from "lucide-react";
+import { LayoutDashboard, Package, Users, DollarSign, TrendingUp, AlertTriangle, ShoppingBag, Plus, Search, MoreVertical, ChevronRight, Download, Edit, Trash2, Eye, LogOut } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 
@@ -48,6 +48,8 @@ interface Product {
   isNewArrival: boolean;
   createdAt: string;
 }
+
+const formatCurrency = (amount: number) => `₹${amount.toLocaleString()}`;
 
 export default function AdminDashboard() {
   const router = useRouter();
@@ -135,8 +137,6 @@ export default function AdminDashboard() {
       default: return "bg-gray-100 text-gray-800";
     }
   };
-
-  const formatCurrency = (amount: number) => `₹${amount.toLocaleString()}`;
 
   return (
     <div className="min-h-screen bg-background">
@@ -237,7 +237,7 @@ export default function AdminDashboard() {
   );
 }
 
-function StatCard({ title, value, icon: Icon, color, trend }: { title: string; value: string | number; icon: React.ReactElement; color: string; trend?: string }) {
+function StatCard({ title, value, icon, color, trend }: { title: string; value: string | number; icon: React.ReactElement; color: string; trend?: string }) {
   return (
     <div className="bg-white rounded-xl border border-navy/5 p-6 shadow-sm">
       <div className="flex items-center justify-between">

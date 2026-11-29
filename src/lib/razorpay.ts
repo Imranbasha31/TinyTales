@@ -1,9 +1,21 @@
 import Razorpay from 'razorpay';
 
-export const razorpay = new Razorpay({
-  key_id: process.env.RAZORPAY_KEY_ID!,
-  key_secret: process.env.RAZORPAY_KEY_SECRET!,
-});
+let razorpayInstance: Razorpay | null = null;
+
+export function getRazorpayClient(): Razorpay {
+  if (!razorpayInstance) {
+    const keyId = process.env.RAZORPAY_KEY_ID;
+    const keySecret = process.env.RAZORPAY_KEY_SECRET;
+    if (!keyId || !keySecret) {
+      throw new Error('Razorpay credentials (RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET) are not configured');
+    }
+    razorpayInstance = new Razorpay({
+      key_id: keyId,
+      key_secret: keySecret,
+    });
+  }
+  return razorpayInstance;
+}
 
 export interface RazorpayOrderOptions {
   amount: number;
@@ -14,7 +26,7 @@ export interface RazorpayOrderOptions {
 
 export async function createRazorpayOrder(options: RazorpayOrderOptions) {
   try {
-    const order = await razorpay.orders.create({
+    const order = await getRazorpayClient().orders.create({
       amount: options.amount,
       currency: options.currency,
       receipt: options.receipt,

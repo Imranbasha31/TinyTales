@@ -90,7 +90,7 @@ export function createRateLimit(config: RateLimitConfig) {
 // Pre-configured rate limiters
 export const authRateLimit = createRateLimit({
   windowMs: 15 * 60 * 1000, // 15 minutes
-  maxRequests: 5, // 5 attempts per 15 minutes
+  maxRequests: process.env.NODE_ENV === 'production' ? 10 : 100,
   keyGenerator: (req: NextRequest) => {
     const forwarded = req.headers.get('x-forwarded-for');
     const ip = forwarded ? forwarded.split(',')[0].trim() : 
@@ -108,7 +108,7 @@ export const apiRateLimit = createRateLimit({
 
 export const strictRateLimit = createRateLimit({
   windowMs: 60000, // 1 minute
-  maxRequests: 10, // 10 requests per minute
+  maxRequests: process.env.NODE_ENV === 'production' ? 10 : 100,
   message: 'Too many requests, please try again later.',
 });
 

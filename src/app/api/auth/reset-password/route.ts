@@ -3,7 +3,6 @@ import connectDB from '@/lib/mongodb';
 import User from '@/models/User';
 import { resetPasswordSchema } from '@/lib/validations';
 import jwt from 'jsonwebtoken';
-import bcrypt from 'bcryptjs';
 
 export async function POST(request: NextRequest) {
   try {
@@ -30,7 +29,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    user.password = await bcrypt.hash(password, 12);
+    user.password = password;
     await user.save();
 
     return NextResponse.json(

@@ -5,14 +5,18 @@ import { handlePreflight, applySecurityHeaders } from "@/lib/security-headers";
 import { apiRateLimit, authRateLimit, strictRateLimit } from "@/lib/rate-limit";
 
 // Initialize rate limiters
-function getRateLimiter(path: string) {
-  if (path.startsWith("/api/auth/")) {
+function getRateLimiter(path: string, method: string) {
+  if (
+    path.startsWith("/api/auth/") &&
+    method === "POST" &&
+    !path.startsWith("/api/auth/_log")
+  ) {
     return authRateLimit;
   }
   if (path.startsWith("/api/admin/")) {
     return strictRateLimit;
   }
-  if (path.startsWith("/api/")) {
+  if (path.startsWith("/api/") && !path.startsWith("/api/auth/")) {
     return apiRateLimit;
   }
   return null;
@@ -30,7 +34,7 @@ export default withAuth(
     const token = req.nextauth.token;
 
     // Apply rate limiting
-    const rateLimiter = getRateLimiter(path);
+    const rateLimiter = getRateLimiter(path, req.method);
     if (rateLimiter) {
       const rateLimitResponse = await rateLimiter(req);
       if (rateLimitResponse) {

@@ -6,8 +6,9 @@ import { useSession } from "next-auth/react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { signOut } from "next-auth/react";
-import { LayoutDashboard, Package, Heart, Settings, LogOut, User, Bell, ChevronRight } from "lucide-react";
+import { LayoutDashboard, Package, Heart, Settings, LogOut, User, Bell, ChevronRight, Plus, Shield } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { Button } from "@/components/ui/Button";
 
 interface Order {
   _id: string;
@@ -167,6 +168,15 @@ export default function AccountPage() {
                     {tab.label}
                   </button>
                 ))}
+                {session?.user?.role === "admin" && (
+                  <Link
+                    href="/admin"
+                    className="w-full flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-navy bg-soft-pink/60 hover:bg-baby-pink/40 transition-colors"
+                  >
+                    <Shield size={20} className="text-navy" />
+                    Admin Dashboard
+                  </Link>
+                )}
               <button
                 onClick={handleSignOut}
                 className="w-full flex items-center gap-3 px-4 py-3 mt-4 rounded-lg text-sm font-medium text-text-body hover:bg-soft-pink hover:text-navy transition-colors"
