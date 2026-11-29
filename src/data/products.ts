@@ -1,0 +1,255 @@
+export const products = [
+  {
+    id: "p1",
+    name: "Wooden Building Blocks Set",
+    category: "Toys & Games",
+    price: 1499,
+    originalPrice: 1899,
+    discount: 21,
+    rating: 4.9,
+    reviews: 128,
+    image:
+      "https://images.unsplash.com/photo-1649843263763-c7a9e29d5ea2?w=600&q=80&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1649843263763-c7a9e29d5ea2?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1649843263765-d283d30f2d8f?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1642379831546-67d5e2bf8bcc?w=1000&q=80&auto=format&fit=crop",
+    ],
+    badge: "bestseller",
+    inStock: true,
+    description:
+      "Classic wooden building blocks that encourage creativity, motor skills and hours of open-ended play.",
+    ageRange: "2+ years",
+  },
+  {
+    id: "p2",
+    name: "Organic Cotton Baby Onesie",
+    category: "Baby Clothing",
+    price: 799,
+    originalPrice: undefined,
+    discount: undefined,
+    rating: 5.0,
+    reviews: 86,
+    image:
+      "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=600&q=80&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1567693016113-11e231136524?w=1000&q=80&auto=format&fit=crop",
+    ],
+    badge: "new",
+    inStock: true,
+    description:
+      "Soft, breathable organic cotton onesie with snap closures for easy changes.",
+    ageRange: "0-12 months",
+  },
+  {
+    id: "p3",
+    name: "Little Explorer Knit Set",
+    category: "Kids' Fashion",
+    price: 2299,
+    originalPrice: 2799,
+    discount: 18,
+    rating: 4.8,
+    reviews: 64,
+    image:
+      "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=600&q=80&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=1000&q=80&auto=format&fit=crop",
+    ],
+    badge: "sale",
+    inStock: true,
+    description:
+      "A timeless knit and denim everyday outfit for little adventurers.",
+    ageRange: "2-6 years",
+  },
+  {
+    id: "p4",
+    name: "Bedtime Stories Collection",
+    category: "Storybooks",
+    price: 899,
+    originalPrice: undefined,
+    discount: undefined,
+    rating: 4.9,
+    reviews: 142,
+    image:
+      "https://images.unsplash.com/photo-1455884981818-54cb785db6fc?w=600&q=80&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1455884981818-54cb785db6fc?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1533561304446-88a43deb6229?w=1000&q=80&auto=format&fit=crop",
+    ],
+    badge: "bestseller",
+    inStock: true,
+    description:
+      "A beautifully illustrated collection of bedtime stories to spark imagination.",
+    ageRange: "3-7 years",
+  },
+  {
+    id: "p5",
+    name: "Alphabet Learning Puzzle",
+    category: "Learning & Education",
+    price: 1199,
+    originalPrice: 1499,
+    discount: 20,
+    rating: 4.7,
+    reviews: 73,
+    image:
+      "https://images.unsplash.com/photo-1600987608520-29713f8cc23e?w=600&q=80&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1600987608520-29713f8cc23e?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1649843263763-c7a9e29d5ea2?w=1000&q=80&auto=format&fit=crop",
+    ],
+    badge: undefined,
+    inStock: true,
+    description:
+      "Interactive wooden alphabet puzzle that makes learning letters fun and tactile.",
+    ageRange: "2+ years",
+  },
+  {
+    id: "p6",
+    name: "Baby Care Essentials Kit",
+    category: "Baby Essentials",
+    price: 1999,
+    originalPrice: 2499,
+    discount: 20,
+    rating: 5.0,
+    reviews: 54,
+    image:
+      "https://images.unsplash.com/photo-1567693016113-11e231136524?w=600&q=80&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1567693016113-11e231136524?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=1000&q=80&auto=format&fit=crop",
+    ],
+    badge: "new",
+    inStock: true,
+    description:
+      "Gentle baby care essentials for bath time and everyday routines.",
+    ageRange: "0-24 months",
+  },
+  {
+    id: "p7",
+    name: "Watercolour Art Set",
+    category: "Arts & Crafts",
+    price: 1299,
+    originalPrice: undefined,
+    discount: undefined,
+    rating: 4.6,
+    reviews: 41,
+    image:
+      "https://images.unsplash.com/photo-1560421683-6856ea585c78?w=600&q=80&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1560421683-6856ea585c78?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1632494057327-c492dccde461?w=1000&q=80&auto=format&fit=crop",
+    ],
+    badge: undefined,
+    inStock: true,
+    description:
+      "Non-toxic watercolour set with brushes and paper for creative little artists.",
+    ageRange: "4+ years",
+  },
+  {
+    id: "p8",
+    name: "Keepsake Memory Box",
+    category: "Gifts & Accessories",
+    price: 1799,
+    originalPrice: 2199,
+    discount: 18,
+    rating: 4.9,
+    reviews: 39,
+    image:
+      "https://images.unsplash.com/photo-1513780194864-9ac1138f93ac?w=600&q=80&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1513780194864-9ac1138f93ac?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=1000&q=80&auto=format&fit=crop",
+    ],
+    badge: undefined,
+    inStock: true,
+    description:
+      "A beautiful keepsake box to store your little one's first memories.",
+    ageRange: "All ages",
+  },
+  {
+    id: "p9",
+    name: "Plush Bear Companion",
+    category: "Toys & Games",
+    price: 1099,
+    originalPrice: undefined,
+    discount: undefined,
+    rating: 4.9,
+    reviews: 95,
+    image:
+      "https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=600&q=80&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1649843263765-d283d30f2d8f?w=1000&q=80&auto=format&fit=crop",
+    ],
+    badge: "new",
+    inStock: true,
+    description:
+      "Ultra-soft plush bear that becomes a cherished bedtime companion.",
+    ageRange: "0+ years",
+  },
+  {
+    id: "p10",
+    name: "Tiny Dancer Ballet Dress",
+    category: "Kids' Fashion",
+    price: 1699,
+    originalPrice: 2199,
+    discount: 23,
+    rating: 4.8,
+    reviews: 67,
+    image:
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=600&q=80&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=1000&q=80&auto=format&fit=crop",
+    ],
+    badge: "sale",
+    inStock: true,
+    description:
+      "A twirl-worthy ballet dress for little dancers who love to shine.",
+    ageRange: "2-8 years",
+  },
+  {
+    id: "p11",
+    name: "Picture Book Treasury",
+    category: "Storybooks",
+    price: 799,
+    originalPrice: undefined,
+    discount: undefined,
+    rating: 4.7,
+    reviews: 110,
+    image:
+      "https://images.unsplash.com/photo-1533561304446-88a43deb6229?w=600&q=80&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1533561304446-88a43deb6229?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1455884981818-54cb785db6fc?w=1000&q=80&auto=format&fit=crop",
+    ],
+    badge: undefined,
+    inStock: true,
+    description:
+      "Treasury of classic picture books with gorgeous illustrations.",
+    ageRange: "3-6 years",
+  },
+  {
+    id: "p12",
+    name: "Wooden Animal Toy Set",
+    category: "Baby Essentials",
+    price: 899,
+    originalPrice: 1199,
+    discount: 25,
+    rating: 4.9,
+    reviews: 78,
+    image:
+      "https://images.unsplash.com/photo-1649843263765-d283d30f2d8f?w=600&q=80&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1649843263765-d283d30f2d8f?w=1000&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1567693016113-11e231136524?w=1000&q=80&auto=format&fit=crop",
+    ],
+    badge: "bestseller",
+    inStock: true,
+    description:
+      "Smooth handcrafted wooden figures safe for little hands and nursery shelves.",
+    ageRange: "6+ months",
+  },
+];

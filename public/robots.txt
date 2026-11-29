@@ -1,0 +1,21 @@
+# TinyTales Robots.txt
+User-agent: *
+Allow: /
+
+# Disallow private/admin areas
+Disallow: /admin/
+Disallow: /account/
+Disallow: /checkout/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /_static/
+Disallow: /*.json$
+Disallow: /search?q=
+Disallow: /cart
+Disallow: /wishlist
+
+# Sitemap
+Sitemap: https://tinytales.in/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 10
