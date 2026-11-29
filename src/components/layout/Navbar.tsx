@@ -99,10 +99,11 @@ export default function Navbar() {
   };
 
   return (
-    <nav
-      ref={navRef}
-      className="sticky top-0 z-[50] bg-white/95 backdrop-blur-sm border-b border-navy/10"
-    >
+    <>
+      <nav
+        ref={navRef}
+        className="sticky top-0 z-[50] bg-white/95 backdrop-blur-sm border-b border-navy/10"
+      >
       <div className="max-w-[1300px] mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -215,6 +216,7 @@ export default function Navbar() {
           </div>
         </div>
       </div>
+      </nav>
 
       {/* Mobile menu */}
       <AnimatePresence>
@@ -347,6 +349,6 @@ export default function Navbar() {
       </AnimatePresence>
 
       <CartDrawer open={cartDrawerOpen} onOpenChange={setCartDrawerOpen} />
-    </nav>
+    </>
   );
 }
