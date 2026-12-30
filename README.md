@@ -40,7 +40,7 @@ A complete, production-ready full-stack e-commerce platform for premium children
 
 ```bash
 # Clone the repository
-cd Project-TinyTales
+cd TinyTales
 
 # Install dependencies
 npm install
